@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pito</title>
+    <style>
+        img {
+            max-width: 75%;
+            height: auto;
+            border: 3px solid rgba(146, 12, 12, 0.616);
+            border-radius:12px
+        }
+    </style>
+</head>
+<body>
+    <h1>CABEZA DE PERRO SIN COLA 
+        
+    </h1>
+    <p>El que nunca desciende</p>
+    <button type="button" id="botonImagen">presione sin miedo</button>
+
+<img id="imagen" src="imagenes/bocagif.gif"
+     alt="Foto de la Bombonera" hidden>
+
+<script>
+    const boton = document.getElementById("botonImagen");
+    const imagen = document.getElementById("imagen");
+
+    boton.addEventListener("click", () => {
+        imagen.hidden = !imagen.hidden;
+        boton.textContent = imagen.hidden ? "Mostrar imagen" : "Ocultar imagen";
+    });
+</script>
+</body>
+</html>
